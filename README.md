@@ -1,17 +1,26 @@
-# Survey Bot — v2.0
-Portfolio project based on Ismatullayev Kamronbek's original idea.
+# Anketa boti — V2.0
 
-## Features
-Persistent questionnaire, validation, personal CSV export, reset and deletion. Commands: /start, /answer TEXT, /export, /reset, /delete.
+Ismatullayev Kamronbekning dastlabki loyiha g‘oyasi asosida qayta tiklangan amaliy loyiha.
 
-## Architecture
-bot_v2.py, config.py, handlers.py, questions.py, service.py, storage.py, telegram_client.py, test_v2.py. Configuration, transport, command handlers, business logic and tests are separated. The original demo entry point is retained.
+## Imkoniyatlar
+So‘rovnoma, javoblarni tekshirish va saqlash, CSV faylga chiqarish, qayta boshlash va o‘chirish.
 
-## Setup
+Buyruqlar: /start, /answer TEXT, /export, /reset, /delete.
+
+## Fayllar tuzilishi
+bot_v2.py, config.py, handlers.py, questions.py, service.py, storage.py, telegram_client.py, test_v2.py.
+
+Sozlamalar, ulanish, buyruqlar, asosiy mantiq va testlar alohida fayllarda. Avvalgi dastur saqlangan.
+
+## Ishga tushirish
 Python 3.10+.
-Install dependencies: `pip install -r requirements.txt`.
-Set the BOT_TOKEN environment variable using a token from BotFather. Never commit credentials.
-Run `python bot_v2.py`.
-Run offline tests: `python -m unittest discover -v`.
+```bash
+pip install -r requirements.txt
+```
+BotFather bergan tokenni BOT_TOKEN muhit o‘zgaruvchisida sozlang. Tokenni GitHub’ga yuklamang.
+```bash
+python bot_v2.py
+python -m unittest discover -v
+```
 
-This is a demo; live Telegram connectivity requires a token and network access.
+Ishlaydigan Telegram bot uchun token va internet kerak.

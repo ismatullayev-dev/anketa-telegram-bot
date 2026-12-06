@@ -1,19 +1,17 @@
-# anketa-telegram-bot
+# Survey Bot — v2.0
+Portfolio project based on Ismatullayev Kamronbek's original idea.
 
-AI-assisted Python learning project for Ismatullayev Kamronbek.
+## Features
+Persistent questionnaire, validation, personal CSV export, reset and deletion. Commands: /start, /answer TEXT, /export, /reset, /delete.
 
-Step-by-step survey with local SQLite storage, cancellation, deletion and Excel-compatible CSV export. Set ADMIN_CHAT_ID for admin-only /export. Do not collect confidential data in the demo.
+## Architecture
+bot_v2.py, config.py, handlers.py, questions.py, service.py, storage.py, telegram_client.py, test_v2.py. Configuration, transport, command handlers, business logic and tests are separated. The original demo entry point is retained.
 
-## Run
-Python 3.10+, no external packages. Create a bot with BotFather and set BOT_TOKEN as an environment variable. Never commit tokens.
+## Setup
+Python 3.10+.
+Install dependencies: `pip install -r requirements.txt`.
+Set the BOT_TOKEN environment variable using a token from BotFather. Never commit credentials.
+Run `python bot_v2.py`.
+Run offline tests: `python -m unittest discover -v`.
 
-```bash
-python main.py
-```
-
-## Tests
-```bash
-python -m unittest -v
-```
-
-Live Telegram integration requires your own token and internet; unit tests run offline.
+This is a demo; live Telegram connectivity requires a token and network access.
